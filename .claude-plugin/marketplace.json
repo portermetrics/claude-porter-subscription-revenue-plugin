@@ -22,7 +22,8 @@
         "payments"
       ],
       "homepage": "https://mcp.portermetrics.com/install",
-      "repository": "https://github.com/portermetrics/claude-porter-subscription-revenue-plugin"
+      "repository": "https://github.com/portermetrics/claude-porter-subscription-revenue-plugin",
+      "license": "LicenseRef-Proprietary"
     }
   ]
 }
