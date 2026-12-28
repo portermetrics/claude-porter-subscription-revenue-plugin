@@ -1,0 +1,28 @@
+{
+  "name": "porter-subscription-revenue",
+  "description": "Official Porter Metrics plugins for Claude — marketing data, reports and campaign management across 25+ ad and analytics platforms.",
+  "owner": {
+    "name": "Porter Metrics Inc",
+    "url": "https://portermetrics.com"
+  },
+  "plugins": [
+    {
+      "name": "porter-subscription-revenue",
+      "displayName": "Subscription Revenue by Porter Metrics",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Explain changes in Stripe subscription revenue. Compare new subscriptions, recurring revenue, cancellations and churn. Report payments and refunds separately from MRR.",
+      "category": "marketing",
+      "tags": [
+        "stripe",
+        "subscription-revenue",
+        "subscriptions",
+        "mrr",
+        "churn",
+        "payments"
+      ],
+      "homepage": "https://mcp.portermetrics.com/install",
+      "repository": "https://github.com/portermetrics/claude-porter-subscription-revenue-plugin"
+    }
+  ]
+}
