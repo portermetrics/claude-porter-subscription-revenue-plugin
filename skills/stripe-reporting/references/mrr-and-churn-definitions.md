@@ -100,4 +100,4 @@ so before the user compares them:
 For an exact figure on a specific day, the Stripe Dashboard's Billing analytics is the
 reference; Porter's series is for trends, breakdowns by product/customer, and blending
 with marketing spend. Report the gap as a definition difference, not as a Porter bug —
-offer offer `report_bug` only if the trend itself disagrees (a churn day the Dashboard does not show). Show the user the text and send it only if they agree. Show the user the text and send it only if they agree.
+offer `report_bug` only if the trend itself disagrees (a churn day the Dashboard does not show). Show the user the text and send it only if they agree.
