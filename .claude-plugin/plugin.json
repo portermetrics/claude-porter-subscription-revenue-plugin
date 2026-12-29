@@ -1,7 +1,7 @@
 {
   "name": "porter-subscription-revenue",
   "displayName": "Subscription Revenue by Porter Metrics",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "license": "LicenseRef-Proprietary",
   "description": "Explain changes in Stripe subscription revenue. Compare new subscriptions, recurring revenue, cancellations and churn. Report payments and refunds separately from MRR.",
   "author": {

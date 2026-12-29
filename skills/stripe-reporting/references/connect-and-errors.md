@@ -47,5 +47,5 @@ reconnect on a 403 loses ten minutes and reproduces the error.
 No write actions (no refunds, no invoices, no subscription changes from Porter); no
 stored history (nothing is ingested to BigQuery — every dashboard load re-reads Stripe);
 no Connect platform roll-ups (each connected account is one Stripe account; a platform's
-connected accounts need their own keys). If the user needs one of these, say so and use
-`request_feature` rather than improvising an action that does not exist.
+connected accounts need their own keys). If the user needs one of these, say so
+rather than improvising an action that does not exist.
