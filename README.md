@@ -32,9 +32,13 @@ Nothing here can charge, refund, pay out or change a subscription.
 
 ## Data
 
-Your questions go to Porter's server, and Porter queries the platform to answer them. The plugin adds no programs to your computer and has no hooks. To upload a file, Claude runs one short upload step that sends it to Porter or its file storage, and only for a file you choose. See the [privacy policy](https://portermetrics.com/en/privacy-policy/) and the [terms](https://portermetrics.com/en/tos/).
+Your questions go to Porter's server, and Porter queries the platform to answer them. The plugin installs no programs on your computer and has no hooks. To upload a file, Claude runs one short upload step that sends it to Porter or its file storage, and only for a file you choose. See the [privacy policy](https://portermetrics.com/en/privacy-policy/) and the [terms](https://portermetrics.com/en/tos/).
 
 ## Get started
+
+```text
+/plugin install porter-subscription-revenue --marketplace portermetrics/claude-porter-subscription-revenue-plugin
+```
 
 Sign in to Porter, or create your account there, and ask "connect my account". You need access to the Stripe account you want to use.
 
